@@ -6,7 +6,7 @@ Wird ein Beitrag oder eine Story eingeplant oder geändert, wird die Zeile hier 
 
 | Termin | Art | Anlass | Dateien | Stand |
 |---|---|---|---|---|
-| Mi 16.12.2026 10:00 | Beitrag | Rückblick Rundfunkgottesdienst 13.12.2026 | `2026-12-13_dlf-rueckblick/apostelblech_01.jpg`, `apostelblech_02.jpg`, `apostelblech_03.jpg`, `apostelblech_04.jpg` | eingeplant am 13.12.2026 |
+| Mi 16.12.2026 10:00 | Beitrag | Rückblick Rundfunkgottesdienst 13.12.2026 | `2026-12-13_dlf-rueckblick/apostelblech_01.jpg`, `apostelblech_02.jpg`, `apostelblech_03.jpg`, `apostelblech_04.jpg` | eingeplant am 13.12.2026; Text am 14.12.2026 um Hinweis auf den Rathausbalkon ergänzt, Bilder unverändert |
 | Mi 16.12.2026 10:05 | Story | Rückblick Rundfunkgottesdienst 13.12.2026 | `2026-12-13_dlf-rueckblick/apostelblech_story.jpg` | eingeplant am 13.12.2026 |
 | Fr 18.12.2026 10:00 | Beitrag | Erinnerung Rathausbalkon 19.12.2026, dazu Christvesper und 1. Weihnachtsfeiertag | `2026-12-19_rathausbalkon/apostelblech_01.jpg`, `2026-12-24_weihnachten/apostelblech_01.jpg` | am 13.12.2026 per Prüfsumme mit Metricool abgeglichen |
 | Fr 18.12.2026 10:05 | Story | Rathausbalkon 19.12.2026 | `2026-12-19_rathausbalkon/apostelblech_story.jpg` | am 13.12.2026 per Prüfsumme mit Metricool abgeglichen |
